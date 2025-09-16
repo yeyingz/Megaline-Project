@@ -1,4 +1,4 @@
-# Desarrollo de un Modelo de Machine Learning para la Estrategia de Retención y Migración de Clientes de Megaline
+# Desarrollo de un Modelo de Machine Learning para la Estrategia de Retención y Migración de Clientes de Megaline (proyecto académico)
 
 ## Descripción del Proyecto
 La compañía de telecomunicaciones **Megaline quiere optimizar sus planes de servicio móvil**. Muchos de sus clientes actuales todavía utilizan planes heredados, y la compañía busca una forma de migrar a los usuarios hacia sus planes más modernos, Smart y Ultra.
