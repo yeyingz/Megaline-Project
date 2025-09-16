@@ -1,3 +1,4 @@
 # Librerías necesarias para el proyecto
 pandas
+matplotlib
 scikit-learn
