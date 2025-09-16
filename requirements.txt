@@ -1,0 +1,3 @@
+# Librerías necesarias para el proyecto
+pandas
+scikit-learn
